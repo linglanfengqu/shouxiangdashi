@@ -1,0 +1,7 @@
+{
+  "name": "Hand of Destiny - Xuan Shi",
+  "description": "An AI-powered Palmistry Grandmaster (Xuan Shi) that interprets your life script, energy flows, and potential through the wisdom of ancient palmistry.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
